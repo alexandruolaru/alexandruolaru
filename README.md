@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Alexandru Olaru
 
-<!--
-**alexandruolaru/alexandruolaru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineer focused on PHP, Laravel, backend systems and API integrations.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* PHP / Laravel / Symfony
+* MySQL / PostgreSQL
+* REST / SOAP APIs
+* JavaScript / React
+* Docker / Git
+
+## 🛠 Experience
+
+* ERP / CRM systems
+* Payment gateway integrations
+* Courier & logistics APIs
+* eFactura / ANAF integrations
+* Backend optimization & automation
+
+## 📍 Current Focus
+
+Building scalable backend systems and business applications.
+
+📍 Craiova, Romania
+💼 Open to remote and hybrid opportunities
